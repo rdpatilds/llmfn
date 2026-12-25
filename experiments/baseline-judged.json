@@ -1,0 +1,1379 @@
+[
+    {
+        "instruction": "Suggest a more formal synonym for \"happy.\"",
+        "input": "",
+        "output": "A more formal synonym for \"happy\" is \"content.\"",
+        "original_score": 98,
+        "model_response": "A more formal synonym for \"happy\" is \"elated.\"",
+        "judge_score": 98,
+        "judge_reason": "“Elated” is a valid, more formal synonym for “happy,” though it conveys a greater degree of happiness."
+    },
+    {
+        "instruction": "List two antonyms for 'intelligent.'",
+        "input": "",
+        "output": "Two antonyms for 'intelligent' are 'stupid' and 'dumb.'",
+        "original_score": 55,
+        "model_response": "Two antonyms for 'intelligent' are 'unintelligent' and 'ignorant.'",
+        "judge_score": 65,
+        "judge_reason": "“Unintelligent” is a direct antonym, but “ignorant” primarily means lacking knowledge rather than lacking intelligence, making it a less accurate choice."
+    },
+    {
+        "instruction": "Rewrite the sentence using a synonym.",
+        "input": "It's hot outside.",
+        "output": "It's scorching outside.",
+        "original_score": 95,
+        "model_response": "It's warm outside.",
+        "judge_score": 90,
+        "judge_reason": "“Warm” is a valid near-synonym for “hot,” though it slightly reduces the intensity of the original sentence."
+    },
+    {
+        "instruction": "Identify the point of view used in the sentence.",
+        "input": "She felt a sense of relief.",
+        "output": "The point of view used in the sentence is third person.",
+        "original_score": 90,
+        "model_response": "The point of view used in the sentence is third-person limited.",
+        "judge_score": 90,
+        "judge_reason": "The response correctly identifies third-person point of view, though the single sentence does not conclusively establish that it is limited rather than omniscient."
+    },
+    {
+        "instruction": "Rewrite the sentence using an idiom.",
+        "input": "He is very lucky.",
+        "output": "He has a stroke of luck.",
+        "original_score": 60,
+        "model_response": "He was born with a silver spoon in his mouth.",
+        "judge_score": 60,
+        "judge_reason": "The response uses a valid idiom, but it specifically means being born into wealth or privilege rather than being very lucky in general."
+    },
+    {
+        "instruction": "Edit the sentence.",
+        "input": "She enjoys reading books.",
+        "output": "She enjoys reading books.",
+        "original_score": 85,
+        "model_response": "She loves reading books.",
+        "judge_score": 85,
+        "judge_reason": "The sentence is grammatically correct, but replacing “enjoys” with “loves” unnecessarily intensifies the original meaning."
+    },
+    {
+        "instruction": "Classify this text as either a scientific article or a news report.",
+        "input": "The researchers found a new species of bird in the Amazon rainforest.",
+        "output": "Scientific article",
+        "original_score": 0,
+        "model_response": "News report.",
+        "judge_score": 0,
+        "judge_reason": "The model classified the text as a news report, contradicting the reference classification of scientific article."
+    },
+    {
+        "instruction": "Take the following noun and turn it into a verb.",
+        "input": "Light",
+        "output": "To light.",
+        "original_score": 55,
+        "model_response": "Illuminate",
+        "judge_score": 65,
+        "judge_reason": "“Illuminate” is a verb related to light, but it is a synonym rather than the direct verb form “to light” requested by the instruction."
+    },
+    {
+        "instruction": "Fill in the blanks with appropriate words.",
+        "input": "The sky was filled with colorful ________ at sunset.",
+        "output": "The sky was filled with colorful clouds at sunset.",
+        "original_score": 95,
+        "model_response": "The sky was filled with colorful hues at sunset.",
+        "judge_score": 100,
+        "judge_reason": "“Hues” fits the sentence grammatically and conveys the colors of the sunset, making it a valid alternative to “clouds.”"
+    },
+    {
+        "instruction": "Rewrite the sentence using a metaphor.",
+        "input": "He is very intelligent.",
+        "output": "He is a genius.",
+        "original_score": 98,
+        "model_response": "He is a lighthouse of wisdom.",
+        "judge_score": 95,
+        "judge_reason": "The response uses a clear, evocative metaphor to convey exceptional intelligence, though wisdom and intelligence have slightly different meanings."
+    },
+    {
+        "instruction": "Generate three verbs that mean the same as 'to speak.'",
+        "input": "",
+        "output": "1. To talk\n2. To converse\n3. To chat",
+        "original_score": 95,
+        "model_response": "1. Talk\n2. Converse\n3. Communicate",
+        "judge_score": 97,
+        "judge_reason": "All three are valid synonyms for 'to speak,' although 'communicate' has a broader meaning that can include nonverbal expression."
+    },
+    {
+        "instruction": "Edit the sentence below to remove any redundant words and make it more concise.",
+        "input": "I actually think that",
+        "output": "I think.",
+        "original_score": 60,
+        "model_response": "I think that",
+        "judge_score": 60,
+        "judge_reason": "The response removes “actually” but retains the unnecessary “that,” leaving the sentence incomplete and less concise than requested."
+    },
+    {
+        "instruction": "Select the noun phrase in the following sentence.",
+        "input": "He enjoyed a delicious cake at the party.",
+        "output": "The noun phrases in the given sentence are \"a delicious cake\" and \"the party.\"",
+        "original_score": 75,
+        "model_response": "\"a delicious cake\"",
+        "judge_score": 75,
+        "judge_reason": "The response correctly identifies “a delicious cake” as a noun phrase but omits the other noun phrase, “the party.”"
+    },
+    {
+        "instruction": "Summarize the plot of Shakespeare's play 'Macbeth'.",
+        "input": "",
+        "output": "Macbeth, a Scottish general, is led to wicked thoughts by the prophecies of three witches, leading him to murder the king and take the throne. His lust for power causes a descent into madness and destruction.",
+        "original_score": 98,
+        "model_response": "\"Macbeth\" is a tragedy by William Shakespeare that explores themes of ambition, power, and guilt. The play begins with Macbeth, a Scottish nobleman and valiant warrior, encountering three witches who prophesy that he will become the King of Scotland. Spurred by this prophecy and his ambitious wife, Lady Macbeth, he murders King Duncan to seize the throne.\n\nOnce king, Macbeth becomes consumed by paranoia and guilt, leading him to commit further atrocities to secure his power, including the murder of his friend Banquo and the massacre of Macduff's family. As Macbeth descends into tyranny and madness, Lady Macbeth is also driven to insanity by guilt and eventually dies.\n\nThe play culminates in a rebellion led by Macduff and Duncan's son, Malcolm. In the final act, Macbeth is confronted and killed by Macduff, who was not \"born of woman\" in the usual way, fulfilling another of the witches' prophecies. Malcolm is restored to the throne, bringing order back to Scotland. The play ends with a reflection on the destructive nature of unchecked ambition and the moral consequences of one's actions.",
+        "judge_score": 98,
+        "judge_reason": "The response accurately and coherently summarizes the play’s central events, characters, and themes, providing useful detail beyond the reference."
+    },
+    {
+        "instruction": "Classify an input string as either a noun or a verb.",
+        "input": "jump",
+        "output": "\"jump\" can be classified as a verb.",
+        "original_score": 82,
+        "model_response": "The input string \"jump\" can be classified as both a noun and a verb, depending on the context in which it is used. As a noun, \"jump\" refers to the act of leaping into the air. As a verb, \"jump\" refers to the action of leaping or springing into the air.",
+        "judge_score": 80,
+        "judge_reason": "The response correctly identifies both grammatical uses of “jump” but does not select a single classification as requested."
+    },
+    {
+        "instruction": "Explain what a neutron star is.",
+        "input": "",
+        "output": "A neutron star is a type of stellar remnant that is extremely dense, composed mostly of neutrons, and is formed after a supernova explosion of a massive star.",
+        "original_score": 95,
+        "model_response": "A neutron star is a type of astronomical object that is formed from the remnants of a massive star after it has undergone a supernova explosion. When a star with a mass between about 8 and 25 times that of the Sun exhausts its nuclear fuel, it can no longer support itself against gravitational collapse. The core of the star collapses under gravity, and if the remaining mass is between about 1.4 and 3 times the mass of the Sun, it forms a neutron star.\n\nNeutron stars are incredibly dense, with masses comparable to that of the Sun but compressed into a sphere with a radius of only about 10 to 20 kilometers. This means that a sugar-cube-sized amount of neutron-star material would weigh about as much as all of humanity combined. The density is so extreme that protons and electrons combine to form neutrons, hence the name \"neutron star.\"\n\nThese stars have extremely strong magnetic fields and can rotate very rapidly, sometimes hundreds of times per second. This rapid rotation and strong magnetic field can result in the emission of beams of electromagnetic radiation, which can be observed as pulsars if the beams sweep past the Earth.\n\nNeutron stars are fascinating objects that provide insights into the behavior of matter under extreme conditions, and they are key to understanding the life cycles of stars and the dynamics of galaxies.",
+        "judge_score": 96,
+        "judge_reason": "The response accurately explains the formation, composition, and extreme density of neutron stars, with helpful additional context, though its approximate mass thresholds are somewhat oversimplified."
+    },
+    {
+        "instruction": "What is the speed of sound in air?",
+        "input": "",
+        "output": "The speed of sound in air is approximately 343 meters per second.",
+        "original_score": 98,
+        "model_response": "The speed of sound in air at room temperature (approximately 20°C or 68°F) is about 343 meters per second (m/s), which is roughly 1,235 kilometers per hour (km/h) or 767 miles per hour (mph). This speed can vary slightly depending on factors such as temperature, humidity, and air pressure.",
+        "judge_score": 97,
+        "judge_reason": "The response gives the correct speed at room temperature and accurate unit conversions, though air pressure has negligible independent effect at a fixed temperature and composition."
+    },
+    {
+        "instruction": "Rewrite the sentence using alliteration.",
+        "input": "The cat chased the mouse.",
+        "output": "The cunning cat chased the mouse.",
+        "original_score": 95,
+        "model_response": "The curious cat chased the clever critter.",
+        "judge_score": 94,
+        "judge_reason": "The response effectively uses alliteration with repeated hard C sounds, but replacing “mouse” with “critter” slightly reduces the specificity of the original meaning."
+    },
+    {
+        "instruction": "Given the following sentence, rewrite it by removing the passive form",
+        "input": "The concert tickets are being sold quickly.",
+        "output": "They are selling the concert tickets quickly.",
+        "original_score": 90,
+        "model_response": "People are quickly buying the concert tickets.",
+        "judge_score": 80,
+        "judge_reason": "The response uses the active voice and conveys the same general situation, but it changes the action from selling to buying rather than simply removing the passive form."
+    },
+    {
+        "instruction": "What is the primary function of the roots of a plant?",
+        "input": "",
+        "output": "The primary function of plant roots is to absorb water and nutrients from the soil. They also anchor the plant in place and store food and nutrients.",
+        "original_score": 35,
+        "model_response": "The primary function of the roots of a plant is to anchor the plant securely in the soil, providing stability and support. Additionally, roots are responsible for absorbing water and essential nutrients from the soil, which are vital for the plant's growth and development. Roots also store food and nutrients, and in some plants, they can propagate new plants through vegetative reproduction.",
+        "judge_score": 35,
+        "judge_reason": "The response correctly lists several root functions but identifies anchorage rather than water and nutrient absorption as the primary function, missing the central point of the question."
+    },
+    {
+        "instruction": "Explain the process of erosion.",
+        "input": "",
+        "output": "Erosion is the process by which soil, rock, and other surface material are worn away and transported by natural forces such as wind or water. It can shape landscapes and affect ecosystems.",
+        "original_score": 38,
+        "model_response": "Erosion is a natural process that involves the gradual wearing away, transportation, and deposition of soil, rock, and other surface materials from one location to another. It is primarily driven by natural forces such as water, wind, ice, and gravity. Here’s a detailed explanation of the process:\n\n1. **Weathering**: Before erosion can occur, weathering must take place. Weathering is the breakdown of rocks and minerals at the Earth's surface through physical, chemical, or biological means. Physical weathering involves the mechanical breakdown of rocks without changing their chemical composition, such as freeze-thaw cycles or thermal expansion. Chemical weathering involves the alteration of the chemical composition of rocks, often through reactions with water, oxygen, or acids. Biological weathering involves the actions of plants and animals, such as roots growing into cracks in rocks.\n\n2. **Detachment**: Once weathering has weakened the rock or soil, erosion begins with the detachment of particles. This can occur through various mechanisms, such as raindrop impact, which dislodges soil particles, or the force of wind lifting loose particles from the ground.\n\n3. **Transportation**: After detachment, the eroded materials are transported from their original location. Water is a major agent of transportation, carrying particles in rivers, streams, and ocean currents. Wind can transport fine particles over long distances, especially in arid regions. Ice, in the form of glaciers, can move large amounts of rock and debris as it flows. Gravity also plays a role, causing materials to move downhill in landslides or mudflows.\n\n4. **Deposition**: Eventually, the transported materials are deposited in a new location when the forces carrying them lose energy. This can occur in various environments, such as riverbanks, ocean floors, or the base of a slope. Deposition leads to the formation of new landforms, such as deltas, sand dunes, and alluvial fans.\n\n5. **Impact on Landscapes**: Over time, erosion shapes landscapes by creating valleys, canyons, and other geological features. It can also lead to soil degradation and loss of fertile land, impacting agriculture and ecosystems.\n\nErosion is a continuous and dynamic process that plays a crucial role in shaping the Earth's surface. While it is a natural phenomenon, human activities such as deforestation, construction, and agriculture can accelerate erosion, leading to environmental challenges.",
+        "judge_score": 38,
+        "judge_reason": "The response correctly explains erosion’s principal mechanisms and effects but inaccurately states that weathering must always precede erosion and treats deposition as part of erosion rather than a related process."
+    },
+    {
+        "instruction": "Classify this speech as either formal or informal.",
+        "input": "Could you please pass the salt?",
+        "output": "This speech is formal.",
+        "original_score": 0,
+        "model_response": "The speech is informal.",
+        "judge_score": 0,
+        "judge_reason": "The response incorrectly classifies the speech as informal, contradicting the reference classification of formal."
+    },
+    {
+        "instruction": "Combine the two ideas in the sentence.",
+        "input": "Learning a new language is useful. It can be challenging.",
+        "output": "Learning a new language is useful but can be challenging.",
+        "original_score": 94,
+        "model_response": "Learning a new language is both useful and challenging.",
+        "judge_score": 93,
+        "judge_reason": "The response combines both ideas fluently into one sentence, though it slightly changes the meaning by presenting a possible challenge as a definite one."
+    },
+    {
+        "instruction": "Create an alliteration with the word 'moon'.",
+        "input": "",
+        "output": "The magnificent moon moved majestically across the midnight sky.",
+        "original_score": 85,
+        "model_response": "Mysterious moonlight mingles with misty meadows.",
+        "judge_score": 82,
+        "judge_reason": "The response creates effective alliteration with repeated M sounds, but uses 'moonlight' rather than the explicitly requested word 'moon'."
+    },
+    {
+        "instruction": "Describe how a rainbow is formed.",
+        "input": "",
+        "output": "A rainbow is formed when sunlight is refracted, dispersed, and reflected in water droplets, resulting in a spectrum of light appearing in the sky.",
+        "original_score": 94,
+        "model_response": "A rainbow is a meteorological phenomenon that is created by the interaction of sunlight and water droplets in the atmosphere. The process involves several key steps:\n\n1. **Refraction**: As sunlight enters a water droplet, it slows down and bends. This bending of light is known as refraction. Since sunlight is composed of different colors, each with its own wavelength, the light is separated into its constituent colors as it refracts. This separation is similar to how a prism works.\n\n2. **Reflection**: Once inside the droplet, the light reflects off the inner surface of the droplet. This internal reflection is crucial for the formation of a rainbow, as it directs the light back towards the direction it came from.\n\n3. **Refraction (again)**: As the light exits the droplet, it refracts once more. This second refraction further separates the light into a spectrum of colors, enhancing the distinct bands of color that we see in a rainbow.\n\n4. **Dispersion**: The combination of refraction and reflection causes the light to spread out into a circle of colors. The colors are typically arranged in the following order from the outer edge to the inner edge: red, orange, yellow, green, blue, indigo, and violet. This sequence is due to the varying degrees of bending experienced by different wavelengths of light, with red light bending the least and violet the most.\n\n5. **Viewing Angle**: A rainbow is observed when the viewer is positioned with their back to the sun and the rain or water droplets are in front of them. The angle at which the light is refracted and reflected back to the observer is typically around 42 degrees for the primary rainbow.\n\nIn summary, a rainbow is formed through the refraction, reflection, and dispersion of sunlight in water droplets, resulting in a spectrum of colors visible in the sky.",
+        "judge_score": 100,
+        "judge_reason": "The response accurately explains refraction, dispersion, and internal reflection in water droplets, with helpful additional details about color order and viewing conditions."
+    },
+    {
+        "instruction": "What is the primary purpose of the United Nations?",
+        "input": "",
+        "output": "The primary purpose of the United Nations is to maintain international peace and security, develop friendly relations among nations, achieve international cooperation, and be a center for harmonizing the actions of nations.",
+        "original_score": 98,
+        "model_response": "The primary purpose of the United Nations (UN) is to maintain international peace and security. It aims to prevent conflict, help parties in conflict make peace, and create the conditions to allow peace to hold and flourish. Additionally, the UN seeks to promote sustainable development, uphold human rights, deliver humanitarian aid, and uphold international law. Through its various agencies and programs, the UN works to address global challenges and foster cooperation among countries to achieve these goals.",
+        "judge_score": 98,
+        "judge_reason": "The response correctly identifies maintaining international peace and security as the UN’s primary purpose and accurately describes its broader goals and cooperative role."
+    },
+    {
+        "instruction": "Define the term 'osmosis'.",
+        "input": "",
+        "output": "Osmosis is the process of movement of water molecules through a semipermeable membrane from a region of low solute concentration to a region of high solute concentration.",
+        "original_score": 98,
+        "model_response": "Osmosis is a biological and chemical process in which solvent molecules, typically water, move across a semipermeable membrane from an area of lower solute concentration to an area of higher solute concentration. This movement aims to equalize solute concentrations on both sides of the membrane. Osmosis is a fundamental mechanism in biological systems, playing a crucial role in maintaining cell turgor, nutrient absorption, and waste removal in living organisms.",
+        "judge_score": 100,
+        "judge_reason": "The response accurately defines osmosis, including the semipermeable membrane and correct direction of solvent movement, and provides relevant biological context."
+    },
+    {
+        "instruction": "Define the term 'mitosis'.",
+        "input": "",
+        "output": "Mitosis is a type of cell division that results in two daughter cells each having the same number and kind of chromosomes as the parent nucleus.",
+        "original_score": 38,
+        "model_response": "Mitosis is a process of cell division in eukaryotic cells that results in the formation of two genetically identical daughter cells from a single parent cell. This process involves several stages: prophase, metaphase, anaphase, and telophase, followed by cytokinesis. During mitosis, the cell's chromosomes are duplicated and evenly distributed to ensure that each daughter cell receives an exact copy of the parent cell's genetic material. Mitosis is essential for growth, development, and tissue repair in multicellular organisms.",
+        "judge_score": 39,
+        "judge_reason": "The definition is correct, but the response incorrectly states that chromosomes are duplicated during mitosis rather than during the preceding S phase of interphase."
+    },
+    {
+        "instruction": "Scramble the given phrase.",
+        "input": "A random phrase",
+        "output": "A nmaodr hrasep",
+        "original_score": 35,
+        "model_response": "dA rnomad hpsrae",
+        "judge_score": 35,
+        "judge_reason": "The response scrambles the phrase but introduces an extra 'd', so it does not preserve the original letters."
+    },
+    {
+        "instruction": "What is the boiling point of water on Mount Everest?",
+        "input": "",
+        "output": "The boiling point of water on Mount Everest is lower than at sea level, around 71 degrees Celsius.",
+        "original_score": 35,
+        "model_response": "The boiling point of water decreases with altitude due to the lower atmospheric pressure. On Mount Everest, which is approximately 8,848 meters (29,029 feet) above sea level, the atmospheric pressure is significantly lower than at sea level. As a result, the boiling point of water on Mount Everest is about 68°C (154°F), compared to 100°C (212°F) at sea level.",
+        "judge_score": 35,
+        "judge_reason": "The response correctly explains the effect of lower atmospheric pressure but gives an inaccurate boiling point of 68°C instead of approximately 71°C."
+    },
+    {
+        "instruction": "Generate a question based on the following statement.",
+        "input": "Plants produce oxygen through the process of photosynthesis.",
+        "output": "How do plants produce oxygen?",
+        "original_score": 95,
+        "model_response": "How do plants produce oxygen through the process of photosynthesis?",
+        "judge_score": 95,
+        "judge_reason": "The response generates a grammatically correct and relevant question based on the statement, though it asks for more detail about photosynthesis than the reference question."
+    },
+    {
+        "instruction": "Provide an example of a complex sentence.",
+        "input": "",
+        "output": "Although it was raining, we decided to go for a walk.",
+        "original_score": 65,
+        "model_response": "Although it was raining heavily, the children decided to play outside because they loved splashing in the puddles.",
+        "judge_score": 100,
+        "judge_reason": "The sentence correctly demonstrates a complex sentence by combining one independent clause with two dependent clauses."
+    },
+    {
+        "instruction": "Rewrite the following sentence to use a metaphor: The sun set behind the hills.",
+        "input": "",
+        "output": "The sun dipped behind the hills like a shy child hiding.",
+        "original_score": 85,
+        "model_response": "The sun dipped behind the hills like a golden coin slipping into a velvet purse.",
+        "judge_score": 85,
+        "judge_reason": "The response creates vivid figurative imagery consistent with the reference, though technically it uses a simile rather than a metaphor because it includes “like.”"
+    },
+    {
+        "instruction": "Explain what a black hole is.",
+        "input": "",
+        "output": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape from it.",
+        "original_score": 98,
+        "model_response": "A black hole is a region in space where the gravitational pull is so intense that nothing, not even light, can escape from it. This phenomenon occurs when a massive star collapses under its own gravity at the end of its life cycle, compressing its mass into an incredibly small and dense point known as a singularity. The boundary surrounding this singularity is called the event horizon, which marks the point of no return for any matter or radiation falling into the black hole.\n\nBlack holes are characterized by their mass, charge, and angular momentum. They can vary in size, from small stellar black holes formed by the collapse of individual stars, to supermassive black holes found at the centers of galaxies, which contain millions to billions of times the mass of our Sun.\n\nDespite their name, black holes are not empty voids but rather regions of space with extremely high density. They can be detected indirectly through their interaction with nearby matter, such as the accretion of gas and dust, which emits X-rays and other forms of radiation as it spirals into the black hole. Additionally, the gravitational effects of black holes can influence the orbits of nearby stars and galaxies, providing further evidence of their presence.",
+        "judge_score": 95,
+        "judge_reason": "The response accurately defines a black hole and clearly explains the event horizon and detection methods, though it slightly oversimplifies black hole formation and the nature of singularities."
+    },
+    {
+        "instruction": "Convert the following verb to its infinitive form",
+        "input": "went",
+        "output": "The infinitive form of 'went' is 'to go'.",
+        "original_score": 95,
+        "model_response": "The infinitive form of the verb \"went\" is \"go.\"",
+        "judge_score": 85,
+        "judge_reason": "The response correctly identifies the bare infinitive “go” but omits “to” from the full infinitive expected by the reference."
+    },
+    {
+        "instruction": "What is the pH of vinegar?",
+        "input": "",
+        "output": "The pH of vinegar is typically around 2.5.",
+        "original_score": 88,
+        "model_response": "The pH of vinegar typically ranges from 2.4 to 3.4. This acidic pH is due to the presence of acetic acid, which is the main component of vinegar.",
+        "judge_score": 90,
+        "judge_reason": "The stated pH range is reasonable and includes the reference value of 2.5, though acetic acid is the main acidic constituent rather than the main component of vinegar, which is water."
+    },
+    {
+        "instruction": "Define the term 'photosynthesis'.",
+        "input": "",
+        "output": "Photosynthesis is the process by which green plants use sunlight to synthesize foods from carbon dioxide and water.",
+        "original_score": 95,
+        "model_response": "Photosynthesis is a biochemical process by which green plants, algae, and some bacteria convert light energy, usually from the sun, into chemical energy stored in glucose. During this process, these organisms absorb carbon dioxide from the air and water from the soil, using chlorophyll in their cells to capture sunlight. This energy is then used to transform carbon dioxide and water into glucose and oxygen. The overall chemical equation for photosynthesis can be summarized as:\n\n\\[ 6CO_2 + 6H_2O + light \\ energy \\rightarrow C_6H_{12}O_6 + 6O_2 \\]\n\nPhotosynthesis is essential for life on Earth as it provides the primary energy source for nearly all ecosystems and is responsible for the oxygen content in the atmosphere.",
+        "judge_score": 95,
+        "judge_reason": "The response correctly defines photosynthesis and provides the standard equation, though it overgeneralizes how algae and bacteria obtain carbon dioxide and water."
+    },
+    {
+        "instruction": "What is the pH of soap?",
+        "input": "",
+        "output": "The pH of soap is typically between 9 and 10.",
+        "original_score": 95,
+        "model_response": "The pH of soap typically ranges from 9 to 10. This alkaline pH is due to the presence of basic substances like sodium hydroxide or potassium hydroxide used in the soap-making process. However, the exact pH can vary depending on the specific formulation and ingredients used in the soap.",
+        "judge_score": 98,
+        "judge_reason": "The response correctly identifies the typical pH range of soap as 9 to 10, matching the reference, and appropriately notes that formulations can vary."
+    },
+    {
+        "instruction": "Rewrite the given sentence to describe the same thing in a positive way.",
+        "input": "The meal was not delicious.",
+        "output": "The meal could use some improvement.",
+        "original_score": 55,
+        "model_response": "The meal had a unique taste.",
+        "judge_score": 55,
+        "judge_reason": "The response uses a potentially positive description but changes the original meaning, since a unique taste does not imply that the meal was not delicious."
+    },
+    {
+        "instruction": "Arrange the following events in chronological order: First Moon Landing, French Revolution, Industrial Revolution.",
+        "input": "",
+        "output": "1. French Revolution\n2. Industrial Revolution\n3. First Moon Landing",
+        "original_score": 35,
+        "model_response": "To arrange the events in chronological order:\n\n1. French Revolution (1789-1799)\n2. Industrial Revolution (late 18th century to early 19th century, generally considered to have started around 1760 and continued into the 1840s)\n3. First Moon Landing (July 20, 1969)",
+        "judge_score": 35,
+        "judge_reason": "Although the response matches the reference order, it incorrectly places the French Revolution before the Industrial Revolution despite correctly stating that the latter began around 1760, before 1789."
+    },
+    {
+        "instruction": "Scramble the given phrase.",
+        "input": "A sunny day",
+        "output": "A nnuys yda",
+        "original_score": 35,
+        "model_response": "nA usnny yad",
+        "judge_score": 35,
+        "judge_reason": "The response scrambles the phrase but introduces an extra 'n', so it does not preserve the original letters."
+    },
+    {
+        "instruction": "What is the pH of baking soda solution?",
+        "input": "",
+        "output": "The pH of a baking soda solution is typically around 9.",
+        "original_score": 98,
+        "model_response": "Baking soda, or sodium bicarbonate (NaHCO₃), is a weak base. When dissolved in water, it forms a basic solution. The pH of a baking soda solution typically ranges from about 8 to 9, depending on the concentration of the solution. A more concentrated solution will have a slightly higher pH within this range.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies baking soda solution as mildly basic and gives an appropriate pH range of 8 to 9, consistent with the reference."
+    },
+    {
+        "instruction": "Rewrite the following sentence to include a personification.",
+        "input": "The wind is very strong today.",
+        "output": "The wind howls with might today, as if declaring its presence.",
+        "original_score": 92,
+        "model_response": "The wind is fiercely howling its strength today.",
+        "judge_score": 94,
+        "judge_reason": "The response personifies the wind by describing it as fiercely howling its strength, preserving the original meaning despite slightly awkward phrasing."
+    },
+    {
+        "instruction": "Given a list of six ingredients, select the two most essential for making a cake.",
+        "input": "sugar, flour, eggs, salt, vanilla, water",
+        "output": "The two most essential ingredients for making a cake from the given list are flour and eggs.",
+        "original_score": 75,
+        "model_response": "The two most essential ingredients for making a cake from the list provided are sugar and flour.",
+        "judge_score": 95,
+        "judge_reason": "Sugar and flour are a defensible choice because both are fundamental to many cakes, and eggs are not essential in eggless recipes."
+    },
+    {
+        "instruction": "Identify the main subject in the sentence.",
+        "input": "The excited students ran to the playground.",
+        "output": "The main subject in the sentence is 'The excited students.'",
+        "original_score": 85,
+        "model_response": "The main subject in the sentence is \"students.\"",
+        "judge_score": 85,
+        "judge_reason": "The response correctly identifies the simple subject, “students,” but omits the modifiers “The excited” that form the complete subject given in the reference."
+    },
+    {
+        "instruction": "Explain the process of combustion.",
+        "input": "",
+        "output": "Combustion is a chemical process in which a substance reacts rapidly with oxygen, releasing heat and light. It typically produces carbon dioxide, water, and energy.",
+        "original_score": 88,
+        "model_response": "Combustion is a chemical process that occurs when a substance reacts rapidly with oxygen, releasing energy in the form of heat and light. This process is commonly referred to as burning. Here’s a detailed explanation of the combustion process:\n\n1. **Reactants**: The primary reactants in combustion are a fuel and an oxidizer. The fuel is typically a hydrocarbon (such as wood, gasoline, or natural gas), and the oxidizer is usually oxygen from the air.\n\n2. **Initiation**: Combustion begins with the ignition of the fuel. This can be initiated by an external source of heat, such as a spark or flame, which provides the energy needed to start the reaction.\n\n3. **Propagation**: Once initiated, the combustion reaction propagates through the fuel. The heat generated by the initial reaction raises the temperature of adjacent fuel molecules, causing them to react with oxygen and continue the process.\n\n4. **Chemical Reaction**: During combustion, the chemical bonds in the fuel molecules break, and new bonds form between the carbon and hydrogen atoms of the fuel and the oxygen atoms. This results in the formation of combustion products, primarily carbon dioxide (CO2) and water (H2O), along with the release of energy.\n\n5. **Energy Release**: The energy released during combustion is primarily in the form of heat, which can be used for various applications, such as heating, powering engines, or generating electricity. Light is also emitted, which is why flames are visible.\n\n6. **Complete vs. Incomplete Combustion**: \n   - **Complete Combustion** occurs when there is a sufficient supply of oxygen, allowing the fuel to react fully and produce carbon dioxide and water as the main products.\n   - **Incomplete Combustion** happens when there is an insufficient supply of oxygen, leading to the production of carbon monoxide (CO), soot, or other hydrocarbons, which are less efficient and can be hazardous.\n\n7. **Byproducts and Emissions**: In addition to CO2 and H2O, combustion can produce other byproducts, such as nitrogen oxides (NOx), sulfur dioxide (SO2), and particulate matter, depending on the fuel composition and combustion conditions. These emissions can have environmental and health impacts.\n\nUnderstanding the combustion process is crucial for improving energy efficiency, reducing emissions, and developing cleaner technologies.",
+        "judge_score": 88,
+        "judge_reason": "The response accurately explains combustion, ignition, energy release, and complete versus incomplete combustion, but incorrectly lists wood as a hydrocarbon rather than a mixture primarily composed of cellulose, hemicellulose, and lignin."
+    },
+    {
+        "instruction": "Generate a humorous anecdote.",
+        "input": "",
+        "output": "Why was the math book sad? Because it had too many problems!",
+        "original_score": 96,
+        "model_response": "One day, I decided to try my hand at baking a cake for the first time. I had watched countless cooking shows and thought, \"How hard can it be?\" I gathered all the ingredients, preheated the oven, and followed the recipe to the letter—or so I thought.\n\nAs I mixed the batter, I noticed it was unusually thick, but I shrugged it off, attributing it to my lack of experience. I poured the mixture into a pan and placed it in the oven, feeling quite proud of myself. About 20 minutes later, a strange smell wafted through the kitchen. I opened the oven door to find my cake had transformed into a volcanic eruption, with batter spilling over the sides and onto the oven floor.\n\nPanicking, I grabbed the nearest thing to clean up the mess—a roll of paper towels. As I frantically tried to mop up the batter, I accidentally knocked over the flour container, creating a cloud of white dust that settled over everything, including me. I looked like a ghostly apparition, covered head to toe in flour.\n\nJust then, my neighbor knocked on the door to return a borrowed tool. As I opened the door, she took one look at my flour-covered self and the chaos behind me and burst into laughter. \"I see you're trying a new beauty regimen,\" she chuckled.\n\nNeedless to say, I decided to stick to store-bought cakes for a while. But hey, at least I learned that baking is not just about following a recipe—it's also about not turning your kitchen into a disaster zone!",
+        "judge_score": 96,
+        "judge_reason": "The response fully satisfies the request with a coherent, humorous anecdote featuring escalating baking mishaps, vivid physical comedy, and a witty remark from the neighbor."
+    },
+    {
+        "instruction": "Convert the sentence to use an indefinite pronoun.",
+        "input": "Someone left a note.",
+        "output": "A note was left by someone.",
+        "original_score": 95,
+        "model_response": "Someone left a note.",
+        "judge_score": 100,
+        "judge_reason": "The original sentence already uses the indefinite pronoun “someone,” so retaining it satisfies the grammatical requirement without an unnecessary change to passive voice."
+    },
+    {
+        "instruction": "Translate 'I am lost' into Italian.",
+        "input": "",
+        "output": "The Italian translation of 'I am lost' is 'Mi sono perso' (if male) or 'Mi sono persa' (if female).",
+        "original_score": 95,
+        "model_response": "Sono perso.",
+        "judge_score": 93,
+        "judge_reason": "“Sono perso” is a valid masculine translation, though “Mi sono perso” is more idiomatic for being physically lost."
+    },
+    {
+        "instruction": "Classify an input string as either a noun or a verb.",
+        "input": "Dance",
+        "output": "'Dance' can be classified as a verb.",
+        "original_score": 85,
+        "model_response": "The input string \"Dance\" can be classified as both a noun and a verb, depending on the context in which it is used. \n\n- As a noun: \"Dance\" refers to a social gathering or event where people move rhythmically to music.\n- As a verb: \"Dance\" refers to the action of moving rhythmically to music. \n\nWithout additional context, it is not possible to definitively classify it as one or the other.",
+        "judge_score": 80,
+        "judge_reason": "The response correctly explains both grammatical uses of “dance,” including the reference classification, but does not select a single category as requested."
+    },
+    {
+        "instruction": "Describe the principle of conservation of energy.",
+        "input": "",
+        "output": "The principle of conservation of energy states that energy cannot be created or destroyed, only transformed from one form to another. This means the total energy of an isolated system remains constant over time.",
+        "original_score": 85,
+        "model_response": "The principle of conservation of energy is a fundamental concept in physics stating that energy cannot be created or destroyed in an isolated system. Instead, energy can only be transformed from one form to another or transferred from one object to another. The total amount of energy within a closed system remains constant over time.\n\nThis principle implies that the total energy before any process or event must equal the total energy after the process or event. For example, in a mechanical system, potential energy can be converted into kinetic energy and vice versa, but the sum of the potential and kinetic energy remains constant if no external forces do work on the system.\n\nThe conservation of energy is a universal law applicable to all types of energy, including mechanical, thermal, chemical, electrical, and nuclear energy. It is a cornerstone of classical mechanics, thermodynamics, and modern physics, providing a framework for analyzing and understanding physical processes across various scientific disciplines.",
+        "judge_score": 82,
+        "judge_reason": "The response correctly states the core principle but conflates closed and isolated systems and overlooks that internal dissipative forces can reduce mechanical energy even without external work."
+    },
+    {
+        "instruction": "What is the formula for calculating power?",
+        "input": "",
+        "output": "The formula for calculating power is power = work/time.",
+        "original_score": 96,
+        "model_response": "The formula for calculating power depends on the context in which you are using the term. Here are a few common formulas:\n\n1. **Mechanical Power**: \n   \\[\n   \\text{Power} (P) = \\frac{\\text{Work} (W)}{\\text{Time} (t)}\n   \\]\n   where work is measured in joules and time in seconds, resulting in power measured in watts.\n\n2. **Electrical Power**: \n   \\[\n   \\text{Power} (P) = \\text{Voltage} (V) \\times \\text{Current} (I)\n   \\]\n   where voltage is measured in volts and current in amperes, resulting in power measured in watts.\n\n3. **Power in terms of force and velocity**:\n   \\[\n   \\text{Power} (P) = \\text{Force} (F) \\times \\text{Velocity} (v)\n   \\]\n   where force is measured in newtons and velocity in meters per second, resulting in power measured in watts.\n\nEach of these formulas is used in different scenarios depending on whether you are dealing with mechanical systems, electrical systems, or other contexts involving force and motion.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly gives the requested formula P = W/t, explains the units, and provides relevant additional formulas for other contexts."
+    },
+    {
+        "instruction": "Find the missing number in the sequence",
+        "input": "2, 4, ?, 8, 10",
+        "output": "The missing number in the sequence is 6.",
+        "original_score": 55,
+        "model_response": "The sequence provided is 2, 4, ?, 8, 10. To find the missing number, let's first identify the pattern in the sequence.\n\nThe difference between consecutive numbers is consistent:\n- 4 - 2 = 2\n- 8 - ? = 2\n- 10 - 8 = 2\n\nThis indicates that the sequence increases by 2 each time. Therefore, the missing number should be 6, as it maintains the consistent difference of 2 between each number.\n\nSo, the complete sequence is 2, 4, 6, 8, 10.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies the missing number as 6 and clearly explains the pattern of increasing by 2."
+    },
+    {
+        "instruction": "Given a sentence, convert it into indirect speech.",
+        "input": "She said, \"I am tired.\"",
+        "output": "She said that she was tired.",
+        "original_score": 100,
+        "model_response": "She said that she was tired.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly converts the sentence into indirect speech, matching the reference exactly."
+    },
+    {
+        "instruction": "Generate a random alphanumeric code of 8 characters.",
+        "input": "",
+        "output": "Here is a randomly generated 8-character alphanumeric code: A3F8J7K2.",
+        "original_score": 100,
+        "model_response": "Here is a random alphanumeric code: 7G4X9B2Q",
+        "judge_score": 100,
+        "judge_reason": "The response provides an eight-character alphanumeric code that fully satisfies the instruction."
+    },
+    {
+        "instruction": "What is the capital of Sweden?",
+        "input": "",
+        "output": "The capital of Sweden is Stockholm.",
+        "original_score": 100,
+        "model_response": "The capital of Sweden is Stockholm.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies Stockholm as the capital of Sweden and fully answers the question."
+    },
+    {
+        "instruction": "What is the capital of China?",
+        "input": "",
+        "output": "The capital of China is Beijing.",
+        "original_score": 100,
+        "model_response": "The capital of China is Beijing.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies Beijing as the capital of China and exactly matches the reference answer."
+    },
+    {
+        "instruction": "Generate a random sequence of 12 digits.",
+        "input": "",
+        "output": "Here is a randomly generated sequence of 12 digits: 728493651280.",
+        "original_score": 100,
+        "model_response": "583947162050",
+        "judge_score": 100,
+        "judge_reason": "The response provides a valid sequence of exactly 12 digits, as requested."
+    },
+    {
+        "instruction": "Convert 50 kilometers to miles.",
+        "input": "",
+        "output": "50 kilometers is approximately 31.07 miles.",
+        "original_score": 100,
+        "model_response": "To convert kilometers to miles, you can use the conversion factor where 1 kilometer is approximately equal to 0.621371 miles. \n\nSo, to convert 50 kilometers to miles:\n\n\\[ 50 \\text{ kilometers} \\times 0.621371 \\text{ miles/kilometer} = 31.06855 \\text{ miles} \\]\n\nTherefore, 50 kilometers is approximately 31.07 miles.",
+        "judge_score": 100,
+        "judge_reason": "The response uses the correct conversion factor and accurately calculates 50 kilometers as approximately 31.07 miles, matching the reference."
+    },
+    {
+        "instruction": "Provide a synonym for 'strong'.",
+        "input": "",
+        "output": "A synonym for 'strong' is 'powerful'.",
+        "original_score": 100,
+        "model_response": "Robust",
+        "judge_score": 100,
+        "judge_reason": "“Robust” is a valid synonym for “strong” and fully satisfies the instruction."
+    },
+    {
+        "instruction": "Determine whether the given two words are synonyms or antonyms.",
+        "input": "Open - Close",
+        "output": "Open and Close are antonyms.",
+        "original_score": 100,
+        "model_response": "Antonyms",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies “Open” and “Close” as antonyms, fully satisfying the instruction."
+    },
+    {
+        "instruction": "Generate a sentence using the word 'charismatic'.",
+        "input": "",
+        "output": "The politician was very charismatic and attracted many followers.",
+        "original_score": 100,
+        "model_response": "The charismatic leader captivated the audience with his inspiring vision and compelling storytelling.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly uses 'charismatic' in a natural, grammatically sound sentence that clearly conveys its meaning."
+    },
+    {
+        "instruction": "What type of animal is a 'whale'?",
+        "input": "",
+        "output": "A whale is a type of mammal.",
+        "original_score": 100,
+        "model_response": "A whale is a marine mammal.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies a whale as a mammal and adds the accurate detail that it is marine."
+    },
+    {
+        "instruction": "Change the sentence \"This should not have happened\" into a declarative sentence.",
+        "input": "",
+        "output": "This should have happened differently.",
+        "original_score": 100,
+        "model_response": "This was not supposed to happen.",
+        "judge_score": 100,
+        "judge_reason": "The response is a grammatically correct declarative sentence that preserves the original meaning."
+    },
+    {
+        "instruction": "What is the abbreviation for 'corporation'?",
+        "input": "",
+        "output": "The abbreviation for 'corporation' is 'corp.'",
+        "original_score": 100,
+        "model_response": "The abbreviation for 'corporation' is 'Corp.'",
+        "judge_score": 100,
+        "judge_reason": "The response gives the correct abbreviation, with a standard capitalization variation."
+    },
+    {
+        "instruction": "Identify the pronoun in the sentence.",
+        "input": "She decided to go to the store.",
+        "output": "The pronoun in the sentence is 'She'.",
+        "original_score": 100,
+        "model_response": "The pronoun in the sentence is \"She.\"",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies “She” as the pronoun, matching the reference answer."
+    },
+    {
+        "instruction": "Calculate the compound interest on a principal amount of $1000 at an annual rate of 4% compounded annually for 5 years.",
+        "input": "",
+        "output": "The compound interest on $1000 at 4% per annum compounded annually for 5 years is approximately $216.65, making the total $1216.65.",
+        "original_score": 100,
+        "model_response": "To calculate the compound interest, we can use the formula:\n\n\\[ A = P \\left(1 + \\frac{r}{n}\\right)^{nt} \\]\n\nWhere:\n- \\( A \\) is the amount of money accumulated after n years, including interest.\n- \\( P \\) is the principal amount (initial investment).\n- \\( r \\) is the annual interest rate (decimal).\n- \\( n \\) is the number of times that interest is compounded per year.\n- \\( t \\) is the time the money is invested for in years.\n\nFor this problem:\n- \\( P = 1000 \\)\n- \\( r = 0.04 \\) (4% as a decimal)\n- \\( n = 1 \\) (compounded annually)\n- \\( t = 5 \\)\n\nPlug these values into the formula:\n\n\\[ A = 1000 \\left(1 + \\frac{0.04}{1}\\right)^{1 \\times 5} \\]\n\\[ A = 1000 \\left(1 + 0.04\\right)^5 \\]\n\\[ A = 1000 \\times (1.04)^5 \\]\n\nNow, calculate \\( (1.04)^5 \\):\n\n\\[ (1.04)^5 = 1.2166529 \\]\n\nSo,\n\n\\[ A = 1000 \\times 1.2166529 \\]\n\\[ A \\approx 1216.65 \\]\n\nThe compound interest is the total amount minus the principal:\n\n\\[ \\text{Compound Interest} = A - P \\]\n\\[ \\text{Compound Interest} = 1216.65 - 1000 \\]\n\\[ \\text{Compound Interest} = 216.65 \\]\n\nTherefore, the compound interest on a principal amount of $1000 at an annual rate of 4% compounded annually for 5 years is approximately $216.65.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly applies the compound interest formula and calculates both the accumulated amount of $1,216.65 and the interest of $216.65, matching the reference."
+    },
+    {
+        "instruction": "Provide a synonym for 'quick'.",
+        "input": "",
+        "output": "A synonym for 'quick' is 'fast'.",
+        "original_score": 100,
+        "model_response": "Rapid",
+        "judge_score": 100,
+        "judge_reason": "“Rapid” is a correct synonym for “quick” and fully satisfies the instruction."
+    },
+    {
+        "instruction": "Explain the function of the respiratory system in humans.",
+        "input": "",
+        "output": "The respiratory system's primary function is to supply the blood with oxygen through breathing and to remove carbon dioxide. It includes the nose, throat, larynx, trachea, bronchi, and lungs.",
+        "original_score": 100,
+        "model_response": "The respiratory system in humans is responsible for facilitating the exchange of gases between the body and the environment, which is essential for sustaining life. Its primary function is to supply oxygen to the body's cells and remove carbon dioxide, a waste product of cellular metabolism. Here’s how it works:\n\n1. **Inhalation**: The process begins when we inhale air through the nose or mouth. The air travels down the pharynx, larynx, and trachea, eventually reaching the bronchi, which are two large tubes that lead into each lung.\n\n2. **Air Passage**: The bronchi further divide into smaller branches called bronchioles within the lungs. These bronchioles end in tiny air sacs known as alveoli.\n\n3. **Gas Exchange**: The alveoli are surrounded by a network of capillaries. Oxygen from the inhaled air diffuses through the walls of the alveoli and enters the blood in the capillaries. Simultaneously, carbon dioxide from the blood diffuses into the alveoli to be exhaled.\n\n4. **Oxygen Transport**: The oxygen-rich blood is then transported by the circulatory system to all the cells in the body, where it is used for energy production in a process called cellular respiration.\n\n5. **Exhalation**: Carbon dioxide, which is produced as a byproduct of cellular respiration, is carried back to the lungs via the bloodstream. It diffuses into the alveoli and is expelled from the body when we exhale.\n\n6. **Regulation**: The respiratory system also plays a role in regulating blood pH by controlling the levels of carbon dioxide in the blood. The brainstem monitors the levels of carbon dioxide and oxygen in the blood and adjusts the rate and depth of breathing accordingly.\n\nOverall, the respiratory system is crucial for maintaining the body's oxygen supply, removing carbon dioxide, and supporting the body's metabolic needs.",
+        "judge_score": 100,
+        "judge_reason": "The response accurately explains the respiratory system’s primary functions, identifies the major structures involved, and clearly describes gas exchange, breathing, and blood pH regulation."
+    },
+    {
+        "instruction": "Edit the following sentence for clarity and style.",
+        "input": "He spoke to the issue quickly.",
+        "output": "He quickly addressed the issue.",
+        "original_score": 100,
+        "model_response": "He addressed the issue promptly.",
+        "judge_score": 100,
+        "judge_reason": "The revision is clear, concise, and natural, preserving the intended meaning while improving the original phrasing."
+    },
+    {
+        "instruction": "Rewrite this sentence to start with 'Although': Despite the rain, they went for a walk.",
+        "input": "",
+        "output": "Although it was raining, they went for a walk.",
+        "original_score": 100,
+        "model_response": "Although it was raining, they went for a walk.",
+        "judge_score": 100,
+        "judge_reason": "The response starts with 'Although,' preserves the original meaning, and exactly matches the reference answer."
+    },
+    {
+        "instruction": "Correct the punctuation in the sentence.",
+        "input": "Its time to go home.",
+        "output": "The corrected sentence should be: 'It's time to go home.'",
+        "original_score": 100,
+        "model_response": "It's time to go home.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly adds the missing apostrophe in “It's” and matches the reference exactly."
+    },
+    {
+        "instruction": "Generate a sentence using the word 'curious'.",
+        "input": "",
+        "output": "The cat was curious about the new toy.",
+        "original_score": 100,
+        "model_response": "The curious cat peered into the open window, eager to explore the mysteries inside.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly uses the word 'curious' in a natural, grammatically correct sentence."
+    },
+    {
+        "instruction": "Arrange the following events in chronological order: Invention of the airplane, Fall of the Berlin Wall, Discovery of America.",
+        "input": "",
+        "output": "1. Discovery of America\n2. Invention of the airplane\n3. Fall of the Berlin Wall",
+        "original_score": 100,
+        "model_response": "1. Discovery of America (1492)\n2. Invention of the airplane (1903)\n3. Fall of the Berlin Wall (1989)",
+        "judge_score": 100,
+        "judge_reason": "The response correctly orders all three events and provides accurate dates consistent with the reference answer."
+    },
+    {
+        "instruction": "Name the device used to measure humidity.",
+        "input": "",
+        "output": "The device used to measure humidity is a hygrometer.",
+        "original_score": 100,
+        "model_response": "The device used to measure humidity is called a hygrometer.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies the hygrometer as the device used to measure humidity and fully satisfies the instruction."
+    },
+    {
+        "instruction": "Suggest an alternate word for 'happy'.",
+        "input": "",
+        "output": "joyful.",
+        "original_score": 100,
+        "model_response": "An alternate word for 'happy' is 'joyful'.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly provides 'joyful' as a synonym for 'happy', matching the reference exactly."
+    },
+    {
+        "instruction": "What is the boiling point of propane in Celsius?",
+        "input": "",
+        "output": "The boiling point of propane is -42 degrees Celsius.",
+        "original_score": 100,
+        "model_response": "The boiling point of propane is approximately -42 degrees Celsius.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly states propane's boiling point as approximately -42 degrees Celsius, matching the reference."
+    },
+    {
+        "instruction": "Rewrite the following sentence to replace any cliché phrases.",
+        "input": "It's a piece of cake",
+        "output": "It's very easy.",
+        "original_score": 100,
+        "model_response": "It's very easy.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly replaces the cliché with clear, literal language and exactly matches the reference answer."
+    },
+    {
+        "instruction": "Describe the process of diffusion.",
+        "input": "",
+        "output": "Diffusion is the movement of particles from an area of higher concentration to an area of lower concentration until they are evenly distributed. It occurs in liquids and gases due to the random movement of particles.",
+        "original_score": 100,
+        "model_response": "Diffusion is the process by which particles spread from an area of higher concentration to an area of lower concentration. This movement is driven by the random motion of particles and continues until there is an even distribution of particles throughout the space, reaching a state of equilibrium.\n\nThe process of diffusion can be described in several key steps:\n\n1. **Initial Concentration Gradient**: Diffusion begins when there is a concentration gradient, meaning there is a difference in the concentration of particles between two regions. For example, if a drop of ink is placed in water, the ink molecules are initially concentrated in one spot.\n\n2. **Random Particle Movement**: Particles are in constant random motion due to their kinetic energy. This motion causes them to collide with each other and spread out over time.\n\n3. **Movement from High to Low Concentration**: As particles move randomly, they tend to move from areas where they are more concentrated to areas where they are less concentrated. This movement is not directed but results from the random motion of particles.\n\n4. **Equilibrium**: Over time, the particles continue to spread out until they are evenly distributed throughout the available space. At this point, the concentration gradient no longer exists, and the system reaches equilibrium. Although particles continue to move, there is no net movement in any particular direction.\n\n5. **Factors Affecting Diffusion**: Several factors can influence the rate of diffusion, including temperature (higher temperatures increase kinetic energy and speed up diffusion), the size of the particles (smaller particles diffuse faster), and the medium through which diffusion occurs (diffusion is generally faster in gases than in liquids or solids).\n\nDiffusion is a fundamental process in many natural and industrial systems, playing a crucial role in biological processes such as respiration and nutrient absorption, as well as in the mixing of substances in chemical reactions.",
+        "judge_score": 100,
+        "judge_reason": "The response accurately explains diffusion, including the concentration gradient, random particle motion, and dynamic equilibrium, with relevant examples and additional details."
+    },
+    {
+        "instruction": "Classify the following text into either fiction or non-fiction.",
+        "input": "The documentary covers the impact of climate change on polar bears.",
+        "output": "Non-fiction.",
+        "original_score": 100,
+        "model_response": "Non-fiction",
+        "judge_score": 100,
+        "judge_reason": "The response correctly classifies the text as non-fiction, matching the reference exactly apart from punctuation."
+    },
+    {
+        "instruction": "Given a sentence, convert it into direct speech.",
+        "input": "She said she was tired.",
+        "output": "'I am tired,' she said.",
+        "original_score": 100,
+        "model_response": "\"I am tired,\" she said.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly converts the sentence into direct speech and matches the reference apart from the equally valid use of double quotation marks."
+    },
+    {
+        "instruction": "Generate a sentence using the word 'meticulous'.",
+        "input": "",
+        "output": "She is very meticulous and always pays attention to details.",
+        "original_score": 100,
+        "model_response": "Her meticulous attention to detail ensured that every aspect of the project was executed flawlessly.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly uses 'meticulous' in a natural, grammatically sound sentence that clearly conveys its meaning."
+    },
+    {
+        "instruction": "Change this sentence grammatically.",
+        "input": "They has seen the movie.",
+        "output": "They have seen the movie.",
+        "original_score": 100,
+        "model_response": "They have seen the movie.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly fixes the subject-verb agreement and exactly matches the reference answer."
+    },
+    {
+        "instruction": "What is the melting point of aluminum in Celsius?",
+        "input": "",
+        "output": "The melting point of aluminum is 660.3 degrees Celsius.",
+        "original_score": 100,
+        "model_response": "The melting point of aluminum is approximately 660.3 degrees Celsius.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly states aluminum’s melting point as approximately 660.3 degrees Celsius, matching the reference."
+    },
+    {
+        "instruction": "What is the chemical symbol for sodium?",
+        "input": "",
+        "output": "The chemical symbol for sodium is Na.",
+        "original_score": 100,
+        "model_response": "The chemical symbol for sodium is Na.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies Na as the chemical symbol for sodium and exactly matches the reference."
+    },
+    {
+        "instruction": "Classify the item as either a fruit or a vegetable.",
+        "input": "Tomato",
+        "output": "Fruit",
+        "original_score": 100,
+        "model_response": "Tomato is classified as a fruit.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly classifies tomato as a fruit, matching the reference answer."
+    },
+    {
+        "instruction": "Rewrite the given sentence to describe the same thing in a positive way.",
+        "input": "The food was not good.",
+        "output": "The food could use some improvement.",
+        "original_score": 100,
+        "model_response": "The food could use some improvement.",
+        "judge_score": 100,
+        "judge_reason": "The response exactly matches the reference and positively reframes the original criticism while preserving its meaning."
+    },
+    {
+        "instruction": "Determine the area of a square with side length of 8 meters.",
+        "input": "",
+        "output": "The area of the square is 64 square meters.",
+        "original_score": 100,
+        "model_response": "To determine the area of a square, you use the formula:\n\n\\[ \\text{Area} = \\text{side length} \\times \\text{side length} \\]\n\nGiven that the side length of the square is 8 meters, the calculation is:\n\n\\[ \\text{Area} = 8 \\, \\text{meters} \\times 8 \\, \\text{meters} = 64 \\, \\text{square meters} \\]\n\nTherefore, the area of the square is 64 square meters.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly applies the area formula and calculates the area as 64 square meters, matching the reference."
+    },
+    {
+        "instruction": "Translate 'Can I have some water?' into French.",
+        "input": "",
+        "output": "Puis-je avoir de l'eau?",
+        "original_score": 100,
+        "model_response": "Puis-je avoir de l'eau ?",
+        "judge_score": 100,
+        "judge_reason": "The translation is accurate and matches the reference, with standard French spacing before the question mark."
+    },
+    {
+        "instruction": "Create a palindrome using the word 'racecar'.",
+        "input": "",
+        "output": "A racecar.",
+        "original_score": 100,
+        "model_response": "A palindrome using the word 'racecar' is simply the word itself: \"racecar\". A palindrome reads the same forwards and backwards.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies “racecar” as a palindrome and accurately explains why it satisfies the instruction."
+    },
+    {
+        "instruction": "Classify this sentence into one of the following topics: health, economy, technology, music",
+        "input": "Electric cars are revolutionizing the automotive industry.",
+        "output": "The topic of the given sentence is technology.",
+        "original_score": 100,
+        "model_response": "Technology",
+        "judge_score": 100,
+        "judge_reason": "The response correctly classifies the sentence as technology, exactly matching the reference answer."
+    },
+    {
+        "instruction": "Rewrite the following sentence so that it is in passive voice.",
+        "input": "The children played the game.",
+        "output": "The game was played by the children.",
+        "original_score": 100,
+        "model_response": "The game was played by the children.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly converts the sentence into passive voice and exactly matches the reference answer."
+    },
+    {
+        "instruction": "Translate 'see you later' into Spanish.",
+        "input": "",
+        "output": "Hasta luego",
+        "original_score": 100,
+        "model_response": "\"See you later\" in Spanish is \"hasta luego.\"",
+        "judge_score": 100,
+        "judge_reason": "The response accurately translates the phrase into Spanish and matches the reference answer."
+    },
+    {
+        "instruction": "Generate a past-tense verb that describes a person singing.",
+        "input": "",
+        "output": "Sang.",
+        "original_score": 100,
+        "model_response": "Sang",
+        "judge_score": 100,
+        "judge_reason": "The response gives the correct past-tense verb, matching the reference exactly apart from punctuation."
+    },
+    {
+        "instruction": "What is the opposite of 'cold'?",
+        "input": "",
+        "output": "The opposite of 'cold' is 'hot'.",
+        "original_score": 100,
+        "model_response": "The opposite of \"cold\" is \"hot.\"",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies \"hot\" as the opposite of \"cold,\" matching the reference exactly in meaning."
+    },
+    {
+        "instruction": "What is the state capital of California?",
+        "input": "",
+        "output": "The state capital of California is Sacramento.",
+        "original_score": 100,
+        "model_response": "The state capital of California is Sacramento.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies Sacramento as the state capital of California and exactly matches the reference answer."
+    },
+    {
+        "instruction": "Determine the state of matter for water at 100 degrees Celsius.",
+        "input": "",
+        "output": "Water is in a gaseous state at 100 degrees Celsius.",
+        "original_score": 100,
+        "model_response": "At 100 degrees Celsius, water is at its boiling point under standard atmospheric pressure (1 atm or 101.3 kPa). At this temperature, water exists in a state of equilibrium between liquid and gas. This means that water can be found as both a liquid and a gas (steam) at 100 degrees Celsius, as it is the temperature at which it transitions from liquid to gas.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies water’s boiling point at standard atmospheric pressure and accurately explains that liquid water and steam can coexist at this temperature, providing greater scientific precision than the reference."
+    },
+    {
+        "instruction": "Rewrite the sentence using a simile.",
+        "input": "The car is very fast.",
+        "output": "The car is as fast as lightning.",
+        "original_score": 100,
+        "model_response": "The car is as fast as a cheetah.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly uses a simile comparing the car's speed to a cheetah while preserving the original meaning."
+    },
+    {
+        "instruction": "Convert 50 miles per hour to kilometers per hour.",
+        "input": "",
+        "output": "50 miles per hour is approximately 80.47 kilometers per hour.",
+        "original_score": 100,
+        "model_response": "To convert miles per hour to kilometers per hour, you can use the conversion factor where 1 mile is approximately equal to 1.60934 kilometers.\n\nSo, to convert 50 miles per hour to kilometers per hour:\n\n\\[ 50 \\text{ miles/hour} \\times 1.60934 \\text{ km/mile} = 80.467 \\text{ km/hour} \\]\n\nTherefore, 50 miles per hour is approximately 80.47 kilometers per hour.",
+        "judge_score": 100,
+        "judge_reason": "The response uses the correct conversion factor and accurately calculates 50 miles per hour as approximately 80.47 kilometers per hour."
+    },
+    {
+        "instruction": "Classify the following animal as carnivore, herbivore, or omnivore.",
+        "input": "Deer",
+        "output": "Herbivore",
+        "original_score": 100,
+        "model_response": "Herbivore",
+        "judge_score": 100,
+        "judge_reason": "The response correctly classifies deer as herbivores and exactly matches the reference answer."
+    },
+    {
+        "instruction": "Translate 'I love you' into Spanish.",
+        "input": "",
+        "output": "Te amo",
+        "original_score": 100,
+        "model_response": "Te quiero.",
+        "judge_score": 100,
+        "judge_reason": "“Te quiero” is a natural and correct Spanish translation of “I love you,” though it can express a different degree of affection than “Te amo.”"
+    },
+    {
+        "instruction": "Change this sentence into the past continuous tense.",
+        "input": "She sings in the choir.",
+        "output": "She was singing in the choir.",
+        "original_score": 100,
+        "model_response": "She was singing in the choir.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly changes the sentence into the past continuous tense and exactly matches the reference."
+    },
+    {
+        "instruction": "Rewrite the sentence using a simile.",
+        "input": "He runs very fast.",
+        "output": "He runs as fast as a cheetah.",
+        "original_score": 100,
+        "model_response": "He runs as fast as a cheetah.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly rewrites the sentence using a simile and exactly matches the reference answer."
+    },
+    {
+        "instruction": "What is the chemical formula for acetic acid?",
+        "input": "",
+        "output": "The chemical formula for acetic acid is CH3COOH.",
+        "original_score": 100,
+        "model_response": "The chemical formula for acetic acid is \\( \\text{C}_2\\text{H}_4\\text{O}_2 \\). It is also commonly written as \\( \\text{CH}_3\\text{COOH} \\) to emphasize its structure, which includes a methyl group (\\( \\text{CH}_3 \\)) attached to a carboxyl group (\\( \\text{COOH} \\)).",
+        "judge_score": 100,
+        "judge_reason": "The response correctly provides both the molecular formula C₂H₄O₂ and the condensed structural formula CH₃COOH, with an accurate explanation of its structure."
+    },
+    {
+        "instruction": "What is the capital of Greece?",
+        "input": "",
+        "output": "The capital of Greece is Athens.",
+        "original_score": 100,
+        "model_response": "The capital of Greece is Athens.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies Athens as the capital of Greece and exactly matches the reference answer."
+    },
+    {
+        "instruction": "Rewrite the sentence using a metaphor.",
+        "input": "The book is very interesting.",
+        "output": "The book is a page-turner.",
+        "original_score": 100,
+        "model_response": "The book is a captivating journey.",
+        "judge_score": 100,
+        "judge_reason": "The response uses a clear metaphor that effectively conveys how interesting and engaging the book is."
+    },
+    {
+        "instruction": "Correct the misspelled word in the following sentence.",
+        "input": "I recieved your message",
+        "output": "The misspelled word \"recieved\" should be spelled \"received.\"",
+        "original_score": 100,
+        "model_response": "I received your message.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly changes “recieved” to “received” and preserves the meaning of the sentence."
+    },
+    {
+        "instruction": "Capitalize each word in the sentence.",
+        "input": "i love watching the sunrise",
+        "output": "I Love Watching The Sunrise",
+        "original_score": 100,
+        "model_response": "I Love Watching The Sunrise",
+        "judge_score": 100,
+        "judge_reason": "The response correctly capitalizes each word and exactly matches the reference."
+    },
+    {
+        "instruction": "Define the term 'democracy'.",
+        "input": "",
+        "output": "Democracy is a system of government where the citizens exercise power by voting. It typically features fair and free elections, protection of human rights, and the rule of law.",
+        "original_score": 100,
+        "model_response": "Democracy is a system of government in which power is vested in the people, who rule either directly or through freely elected representatives. It is characterized by principles such as political equality, majority rule, and the protection of individual rights and freedoms. In a democratic system, citizens have the right to participate in decision-making processes, typically through voting in elections, and there is an emphasis on transparency, accountability, and the rule of law. Democracy also often includes the separation of powers among different branches of government to prevent the concentration of authority and to ensure checks and balances.",
+        "judge_score": 100,
+        "judge_reason": "The response accurately defines democracy, distinguishes direct from representative rule, and correctly describes its key principles and institutions."
+    },
+    {
+        "instruction": "Convert the angle from radians to degrees.",
+        "input": "π/2 radians",
+        "output": "π/2 radians is 90 degrees.",
+        "original_score": 100,
+        "model_response": "To convert an angle from radians to degrees, you can use the conversion factor \\( \\frac{180}{\\pi} \\). \n\nGiven the angle \\( \\frac{\\pi}{2} \\) radians, the conversion to degrees is calculated as follows:\n\n\\[\n\\frac{\\pi}{2} \\times \\frac{180}{\\pi} = \\frac{180\\pi}{2\\pi} = \\frac{180}{2} = 90 \\text{ degrees}\n\\]\n\nTherefore, \\( \\frac{\\pi}{2} \\) radians is equal to 90 degrees.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly applies the radians-to-degrees conversion factor and obtains 90 degrees, matching the reference answer."
+    },
+    {
+        "instruction": "Automatically correct the given sentence.",
+        "input": "I want to go to london.",
+        "output": "I want to go to London.",
+        "original_score": 100,
+        "model_response": "I want to go to London.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly capitalizes London and exactly matches the reference sentence."
+    },
+    {
+        "instruction": "What is the opposite of 'rich'?",
+        "input": "",
+        "output": "The opposite of 'rich' is 'poor'.",
+        "original_score": 100,
+        "model_response": "The opposite of \"rich\" is \"poor.\"",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies “poor” as the opposite of “rich,” exactly matching the reference."
+    },
+    {
+        "instruction": "Rewrite the sentence using a metaphor.",
+        "input": "He is very wise.",
+        "output": "He is a fountain of wisdom.",
+        "original_score": 100,
+        "model_response": "He is a lighthouse guiding ships through the stormy seas of uncertainty.",
+        "judge_score": 97,
+        "judge_reason": "The response uses a vivid lighthouse metaphor to convey wisdom through the ability to guide others through uncertainty."
+    },
+    {
+        "instruction": "Rewrite this English sentence into passive voice.",
+        "input": "Alex fixed the car.",
+        "output": "The car was fixed by Alex.",
+        "original_score": 100,
+        "model_response": "The car was fixed by Alex.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly converts the sentence into passive voice while preserving its meaning and tense, exactly matching the reference."
+    },
+    {
+        "instruction": "List the ingredients required to make a basic salad.",
+        "input": "",
+        "output": "Ingredients for a basic salad typically include lettuce, tomatoes, cucumbers, and dressing.",
+        "original_score": 100,
+        "model_response": "To make a basic salad, you will need the following ingredients:\n\n1. Lettuce (such as romaine, iceberg, or mixed greens)\n2. Tomatoes\n3. Cucumber\n4. Carrots\n5. Red onion\n6. Bell pepper\n7. Olive oil (for dressing)\n8. Lemon juice or vinegar (for dressing)\n9. Salt and pepper (to taste)\n\nOptional additions:\n- Croutons\n- Cheese (such as feta or parmesan)\n- Nuts or seeds (such as almonds or sunflower seeds)\n- Avocado\n\nThese ingredients can be adjusted based on personal preference or dietary needs.",
+        "judge_score": 100,
+        "judge_reason": "The response includes all the core ingredients from the reference, provides a simple dressing, and offers appropriate optional additions."
+    },
+    {
+        "instruction": "Name a solid commonly found in the Earth's crust.",
+        "input": "",
+        "output": "A solid commonly found in the Earth's crust is granite.",
+        "original_score": 100,
+        "model_response": "A solid commonly found in the Earth's crust is quartz.",
+        "judge_score": 100,
+        "judge_reason": "Quartz is a solid mineral commonly found in the Earth's crust, making it an equally valid answer."
+    },
+    {
+        "instruction": "Convert the given sentence into passive voice.",
+        "input": "The company will announce the results tomorrow.",
+        "output": "The results will be announced by the company tomorrow.",
+        "original_score": 100,
+        "model_response": "The results will be announced by the company tomorrow.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly converts the sentence into passive voice and exactly matches the reference answer."
+    },
+    {
+        "instruction": "Generate a sentence using the word 'persistent'.",
+        "input": "",
+        "output": "He is very persistent and never gives up.",
+        "original_score": 100,
+        "model_response": "Despite numerous setbacks, her persistent efforts eventually led to success.",
+        "judge_score": 100,
+        "judge_reason": "The response provides a grammatically correct, natural sentence that uses 'persistent' appropriately."
+    },
+    {
+        "instruction": "Translate 'family' into Italian.",
+        "input": "",
+        "output": "The Italian word for 'family' is 'famiglia'.",
+        "original_score": 100,
+        "model_response": "The word 'family' translates to 'famiglia' in Italian.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly translates 'family' into Italian as 'famiglia' and fully satisfies the instruction."
+    },
+    {
+        "instruction": "Translate 'How are you?' into French.",
+        "input": "",
+        "output": "The French translation of 'How are you?' is 'Comment ça va?'.",
+        "original_score": 100,
+        "model_response": "\"How are you?\" in French is \"Comment ça va ?\"",
+        "judge_score": 100,
+        "judge_reason": "The translation is correct and matches the reference, with standard French spacing before the question mark."
+    },
+    {
+        "instruction": "Edit the following sentence for grammar.",
+        "input": "We goes to the park every Sunday.",
+        "output": "We go to the park every Sunday.",
+        "original_score": 100,
+        "model_response": "We go to the park every Sunday.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly fixes the subject-verb agreement and matches the reference exactly."
+    },
+    {
+        "instruction": "What is the boiling point of water at sea level?",
+        "input": "",
+        "output": "The boiling point of water at sea level is 100 degrees Celsius.",
+        "original_score": 100,
+        "model_response": "The boiling point of water at sea level is 100 degrees Celsius (212 degrees Fahrenheit).",
+        "judge_score": 100,
+        "judge_reason": "The response correctly states the boiling point of water at sea level and provides an accurate Fahrenheit conversion."
+    },
+    {
+        "instruction": "Rewrite the sentence using an idiom.",
+        "input": "The test was very easy.",
+        "output": "The test was a piece of cake.",
+        "original_score": 100,
+        "model_response": "The test was a piece of cake.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly uses the idiom “a piece of cake” to convey that the test was very easy and exactly matches the reference."
+    },
+    {
+        "instruction": "Translate 'Happy Birthday' into Spanish.",
+        "input": "",
+        "output": "The Spanish translation of 'Happy Birthday' is 'Feliz Cumpleaños'.",
+        "original_score": 100,
+        "model_response": "\"Happy Birthday\" in Spanish is \"Feliz Cumpleaños.\"",
+        "judge_score": 100,
+        "judge_reason": "The response accurately translates 'Happy Birthday' into Spanish and matches the reference answer."
+    },
+    {
+        "instruction": "Convert the following sentence to use a conditional clause: If it rains, we will stay indoors.",
+        "input": "",
+        "output": "We will stay indoors if it rains.",
+        "original_score": 100,
+        "model_response": "We will stay indoors if it rains.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly uses a conditional clause and exactly matches the reference answer."
+    },
+    {
+        "instruction": "What is an antonym for 'hot'?",
+        "input": "",
+        "output": "An antonym for 'hot' is 'cold'.",
+        "original_score": 100,
+        "model_response": "An antonym for \"hot\" is \"cold.\"",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies “cold” as an antonym for “hot,” matching the reference answer."
+    },
+    {
+        "instruction": "Correct the grammatical errors in this sentence.",
+        "input": "He don't know nothing about it.",
+        "output": "He doesn't know anything about it.",
+        "original_score": 100,
+        "model_response": "He doesn't know anything about it.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly fixes the subject-verb agreement and double negative, exactly matching the reference."
+    },
+    {
+        "instruction": "What are the first 10 elements of the Fibonacci sequence?",
+        "input": "",
+        "output": "0, 1, 1, 2, 3, 5, 8, 13, 21, 34.",
+        "original_score": 100,
+        "model_response": "The first 10 elements of the Fibonacci sequence are:\n\n1. 0\n2. 1\n3. 1\n4. 2\n5. 3\n6. 5\n7. 8\n8. 13\n9. 21\n10. 34",
+        "judge_score": 100,
+        "judge_reason": "The response correctly lists all ten Fibonacci elements in the proper order, exactly matching the reference."
+    },
+    {
+        "instruction": "Provide an example of a compound sentence.",
+        "input": "",
+        "output": "I played the piano, and she sang along.",
+        "original_score": 100,
+        "model_response": "I wanted to go for a walk, but it started raining heavily.",
+        "judge_score": 100,
+        "judge_reason": "The sentence correctly joins two independent clauses with a comma and the coordinating conjunction “but,” making it a compound sentence."
+    },
+    {
+        "instruction": "Edit the given sentence to make it grammatically correct.",
+        "input": "She dont have any money",
+        "output": "She doesn't have any money.",
+        "original_score": 100,
+        "model_response": "She doesn't have any money.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly fixes the subject-verb agreement and punctuation, exactly matching the reference answer."
+    },
+    {
+        "instruction": "Categorize the given list of animals.",
+        "input": "Shark, Dolphin, Trout",
+        "output": "Fish: Shark, Trout\nMammals: Dolphin",
+        "original_score": 100,
+        "model_response": "1. **Shark** - Fish\n2. **Dolphin** - Mammal\n3. **Trout** - Fish",
+        "judge_score": 100,
+        "judge_reason": "The response correctly categorizes all three animals and matches the reference classifications."
+    },
+    {
+        "instruction": "Suggest a continuation for the sentence.",
+        "input": "When the sun set,",
+        "output": "\"the sky turned a brilliant shade of orange, casting a warm glow over the city.\"",
+        "original_score": 100,
+        "model_response": "the sky transformed into a canvas of vibrant oranges and purples, casting a warm glow over the tranquil landscape.",
+        "judge_score": 100,
+        "judge_reason": "The continuation is grammatically correct, vivid, and naturally completes the sentence in a way that closely matches the reference."
+    },
+    {
+        "instruction": "Convert the given sentence into active voice.",
+        "input": "The law was passed by the government.",
+        "output": "The government passed the law.",
+        "original_score": 100,
+        "model_response": "The government passed the law.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly converts the sentence into active voice and exactly matches the reference."
+    },
+    {
+        "instruction": "What is the boiling point of acetone in Celsius?",
+        "input": "",
+        "output": "The boiling point of acetone is 56 degrees Celsius.",
+        "original_score": 100,
+        "model_response": "The boiling point of acetone is approximately 56 degrees Celsius.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly gives acetone's boiling point as approximately 56 degrees Celsius, matching the reference."
+    },
+    {
+        "instruction": "Rewrite the sentence using an idiom.",
+        "input": "The storm started suddenly.",
+        "output": "The storm came out of the blue.",
+        "original_score": 100,
+        "model_response": "The storm came out of the blue.",
+        "judge_score": 100,
+        "judge_reason": "The response exactly matches the reference and correctly uses the idiom “out of the blue” to convey the storm’s sudden onset."
+    },
+    {
+        "instruction": "Convert 50 centimeters to meters.",
+        "input": "",
+        "output": "50 centimeters is 0.5 meters.",
+        "original_score": 100,
+        "model_response": "50 centimeters is equal to 0.5 meters.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly converts 50 centimeters to 0.5 meters and fully satisfies the instruction."
+    },
+    {
+        "instruction": "Categorize the following sentence as a statement, a question, or an exclamation.",
+        "input": "What a beautiful day!",
+        "output": "Exclamation.",
+        "original_score": 100,
+        "model_response": "Exclamation.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies the sentence as an exclamation and exactly matches the reference answer."
+    },
+    {
+        "instruction": "What is the plural form of 'octopus'?",
+        "input": "",
+        "output": "The plural form of 'octopus' can be 'octopuses' or 'octopi'.",
+        "original_score": 100,
+        "model_response": "The plural form of \"octopus\" can be \"octopuses\" or \"octopi.\" Both are commonly accepted, though \"octopuses\" is more widely used in modern English. Additionally, \"octopodes\" is another plural form, based on the word's Greek origins.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies both accepted plurals in the reference and accurately adds the less common Greek-derived form, \"octopodes.\""
+    },
+    {
+        "instruction": "Convert this declarative sentence into a command: 'You should check the report.'",
+        "input": "",
+        "output": "Check the report.",
+        "original_score": 100,
+        "model_response": "Check the report.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly converts the declarative sentence into an imperative and exactly matches the reference."
+    },
+    {
+        "instruction": "Convert 15 liters to milliliters.",
+        "input": "",
+        "output": "15 liters is 15000 milliliters.",
+        "original_score": 100,
+        "model_response": "To convert liters to milliliters, you multiply the number of liters by 1,000, since there are 1,000 milliliters in a liter. \n\nSo, 15 liters is equal to:\n\n15 liters × 1,000 milliliters/liter = 15,000 milliliters.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly applies the conversion factor of 1,000 and gives the exact answer of 15,000 milliliters."
+    },
+    {
+        "instruction": "Generate a sentence using the word 'serendipity'.",
+        "input": "",
+        "output": "Discovering the quaint café down the alley was pure serendipity.",
+        "original_score": 100,
+        "model_response": "While wandering through the old bookstore, I experienced a moment of serendipity when I stumbled upon a rare first edition of my favorite novel.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly uses 'serendipity' in a natural, grammatically sound sentence that clearly illustrates its meaning."
+    },
+    {
+        "instruction": "Evaluate the following phrase by transforming it into the spelling given.",
+        "input": "freind --> friend",
+        "output": "The spelling of the given phrase \"freind\" is incorrect, the correct spelling is \"friend\".",
+        "original_score": 100,
+        "model_response": "The phrase \"freind\" is transformed into the correct spelling \"friend.\"",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies and provides the requested spelling correction from “freind” to “friend.”"
+    },
+    {
+        "instruction": "Identify the preposition in the sentence.",
+        "input": "The cat is under the table.",
+        "output": "The preposition in the sentence is 'under'.",
+        "original_score": 100,
+        "model_response": "The preposition in the sentence is \"under.\"",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies \"under\" as the preposition and fully satisfies the instruction."
+    },
+    {
+        "instruction": "Convert 4 liters to milliliters.",
+        "input": "",
+        "output": "4 liters is 4000 milliliters.",
+        "original_score": 100,
+        "model_response": "To convert liters to milliliters, you multiply the number of liters by 1,000, since there are 1,000 milliliters in a liter. \n\nSo, 4 liters is equal to:\n\n4 liters × 1,000 milliliters/liter = 4,000 milliliters.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly converts 4 liters to 4,000 milliliters and clearly explains the conversion factor."
+    },
+    {
+        "instruction": "Provide a synonym for 'clever.'",
+        "input": "",
+        "output": "A synonym for 'clever' is 'smart.'",
+        "original_score": 100,
+        "model_response": "Ingenious",
+        "judge_score": 100,
+        "judge_reason": "“Ingenious” is a valid synonym for “clever” and directly fulfills the instruction."
+    },
+    {
+        "instruction": "Generate an antonym for the word 'calm.'",
+        "input": "",
+        "output": "An antonym for the word 'calm' could be 'agitated.'",
+        "original_score": 100,
+        "model_response": "The antonym for the word 'calm' is 'agitated.'",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies 'agitated' as an antonym for 'calm,' matching the reference answer."
+    },
+    {
+        "instruction": "Split the following sentence into two declarative sentences: \"The book is interesting but the cover is dull\".",
+        "input": "",
+        "output": "The book is interesting.\nThe cover is dull.",
+        "original_score": 100,
+        "model_response": "The book is interesting. The cover is dull.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly splits the original sentence into two declarative sentences while preserving its meaning and matching the reference."
+    },
+    {
+        "instruction": "Combine the two sentences into a single coherent sentence.",
+        "input": "She studied hard. She passed the exam.",
+        "output": "She studied hard, so she passed the exam.",
+        "original_score": 100,
+        "model_response": "By studying hard, she passed the exam.",
+        "judge_score": 100,
+        "judge_reason": "The response combines both sentences into one grammatically correct, coherent sentence while preserving their intended causal relationship."
+    },
+    {
+        "instruction": "Name three types of biomes.",
+        "input": "",
+        "output": "Forest, desert, and grassland.",
+        "original_score": 100,
+        "model_response": "1. **Tropical Rainforest**: Characterized by high rainfall and warm temperatures year-round, tropical rainforests are rich in biodiversity and are home to a vast array of plant and animal species.\n\n2. **Desert**: Deserts are defined by their low precipitation levels. They can be hot, like the Sahara, or cold, like the Gobi, and are known for their extreme temperature variations between day and night.\n\n3. **Tundra**: Found in the Arctic and on high mountain tops, tundras are cold, treeless regions where the subsoil is permanently frozen. They have a short growing season and are home to specially adapted plants and animals.",
+        "judge_score": 100,
+        "judge_reason": "The response correctly names three distinct biomes and provides relevant descriptions, fully satisfying the instruction."
+    },
+    {
+        "instruction": "Generate a random sequence of 10 digits.",
+        "input": "",
+        "output": "Here is a randomly generated sequence of 10 digits: 9274036185.",
+        "original_score": 100,
+        "model_response": "Here is a random sequence of 10 digits: 4829175306",
+        "judge_score": 100,
+        "judge_reason": "The response provides a valid sequence of exactly 10 digits, fully satisfying the request."
+    },
+    {
+        "instruction": "What is an antonym of 'soft'?",
+        "input": "",
+        "output": "hard.",
+        "original_score": 100,
+        "model_response": "An antonym of \"soft\" is \"hard.\"",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies “hard” as an antonym of “soft,” exactly matching the reference."
+    },
+    {
+        "instruction": "Identify the correct spelling of the following word.",
+        "input": "Necesary",
+        "output": "The correct spelling is \"Necessary\".",
+        "original_score": 100,
+        "model_response": "The correct spelling of the word is \"Necessary.\"",
+        "judge_score": 100,
+        "judge_reason": "The response correctly identifies the spelling as \"Necessary,\" matching the reference."
+    },
+    {
+        "instruction": "What is the formula for kinetic energy?",
+        "input": "",
+        "output": "The formula for kinetic energy is KE = 1/2 mv², where m is mass and v is velocity.",
+        "original_score": 100,
+        "model_response": "The formula for kinetic energy (KE) is given by:\n\n\\[ KE = \\frac{1}{2} m v^2 \\]\n\nwhere:\n- \\( m \\) is the mass of the object,\n- \\( v \\) is the velocity of the object. \n\nThis formula calculates the kinetic energy of an object in motion, measured in joules (J) in the International System of Units (SI).",
+        "judge_score": 100,
+        "judge_reason": "The response gives the correct kinetic energy formula, accurately defines both variables, and correctly identifies the SI unit as joules."
+    }
+]

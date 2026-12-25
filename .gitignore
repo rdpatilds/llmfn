@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Model weights (too large for GitHub)
+*.pth
+gpt2/
+
+# Reference book, not ours to redistribute
+doc/*.pdf

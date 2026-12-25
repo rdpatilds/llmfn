@@ -1,0 +1,9 @@
+torch
+tiktoken
+tensorflow
+tqdm
+matplotlib
+numpy
+psutil
+requests
+python-dotenv

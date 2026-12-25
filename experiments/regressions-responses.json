@@ -1,0 +1,30 @@
+[
+    {
+        "instruction": "Change the sentence \"This should not have happened\" into a declarative sentence.",
+        "input": "",
+        "output": "This should have happened differently.",
+        "original_score": 100,
+        "model_response": "This did not happen."
+    },
+    {
+        "instruction": "Describe the process of diffusion.",
+        "input": "",
+        "output": "Diffusion is the movement of particles from an area of higher concentration to an area of lower concentration until they are evenly distributed. It occurs in liquids and gases due to the random movement of particles.",
+        "original_score": 100,
+        "model_response": "Diffusion is the process by which molecules move from an area of higher concentration to an area of lower concentration until equilibrium is reached. This movement occurs due to the random thermal motion of particles and does not require energy input. Diffusion can occur in gases, liquids, and solids, and is a fundamental mechanism for the transport of substances in biological systems."
+    },
+    {
+        "instruction": "Classify the item as either a fruit or a vegetable.",
+        "input": "Tomato",
+        "output": "Fruit",
+        "original_score": 100,
+        "model_response": "Fruit"
+    },
+    {
+        "instruction": "Convert the following sentence to use a conditional clause: If it rains, we will stay indoors.",
+        "input": "",
+        "output": "We will stay indoors if it rains.",
+        "original_score": 100,
+        "model_response": "We will stay indoors if it rains."
+    }
+]
